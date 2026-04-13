@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Support Assistant</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Ionicons for beautiful icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="bot-profile">
+                <div class="avatar">
+                    <ion-icon name="headset-outline"></ion-icon>
+                </div>
+                <div class="bot-info">
+                    <h1>Support Agent</h1>
+                    <span class="status"><span class="dot"></span> Online</span>
+                </div>
+            </div>
+            <div class="actions">
+                <button class="icon-btn" title="Settings"><ion-icon name="ellipsis-vertical"></ion-icon></button>
+            </div>
+        </header>
+
+        <!-- Messages Area -->
+        <div class="chat-messages" id="chat-messages">
+            <!-- Initial Bot Message -->
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>Hello! Welcome to our E-commerce Support. How can I help you today? You can ask me about
+                        shipping, returns, orders, or accounts.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <footer class="chat-input-area">
+            <form id="chat-form" class="input-form">
+                <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+                <button type="submit" class="send-btn" id="send-btn"><ion-icon name="send"></ion-icon></button>
+            </form>
+            <div class="footer-note">Powered by Team Syndicate</div>
+        </footer>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

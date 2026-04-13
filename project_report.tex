@@ -1,0 +1,85 @@
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{listings}
+
+% Formatting details
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+    pdftitle={Retrieval-Based FAQ Chatbot},
+}
+
+% Title, Author, Date
+\title{\textbf{Retrieval-Based FAQ Chatbot}\\ \Large A Deep Learning Approach for E-Commerce Customer Support}
+\author{\textbf{Team Syndicate}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This document outlines the design, architecture, and implementation of a Retrieval-Based FAQ Chatbot developed for an E-Commerce platform. Driven by Deep Learning via Sentence Transformers, the system utilizes high-dimensional text embeddings and cosine similarity to match user queries with the most relevant Frequently Asked Questions (FAQs). The application boasts a high-performance backend mapped to a modern, aesthetically premium front-end.
+\end{abstract}
+
+\vspace{1em}
+\hrule
+\vspace{2em}
+
+\section{Introduction}
+The Retrieval-Based FAQ Chatbot is an intelligent web application designed to automate customer support for an e-commerce platform. Traditional chatbots often rely on rigid rule-based if-then logic or exact keyword matching, which fail when users use synonyms or unexpected phrasing. 
+
+To solve this, our project leverages \textbf{Deep Learning text embeddings}. By translating sentences into dense mathematical vectors, the chatbot captures the semantic \textit{meaning} behind a question rather than just its individual words. This allows customers to ask questions naturally and still receive accurate, instant answers drawn from the site's knowledge base.
+
+\section{Technology Stack}
+The project relies on a modern, robust, and lightweight technology stack:
+
+\begin{itemize}
+    \item \textbf{Deep Learning Models:} \texttt{sentence-transformers} (specifically the \texttt{all-MiniLM-L6-v2} model) running on \texttt{PyTorch}.
+    \item \textbf{Backend Framework:} \texttt{FastAPI} (Python) coupled with \texttt{Uvicorn} for high-speed, asynchronous REST API serving.
+    \item \textbf{Data Storage:} A structured \texttt{JSON} dataset (\texttt{faq\_data.json}) containing E-Commerce Q\&A pairs.
+    \item \textbf{Frontend Interface:} Semantic \texttt{HTML5}, \texttt{Vanilla JavaScript}, and \texttt{Vanilla CSS} (utilizing Glassmorphism aesthetics, dynamic blob animations, and responsive CSS grids).
+\end{itemize}
+
+\section{Core Deep Learning Engine}
+At the heart of the project is the Retrieval mechanism. Rather than generating text word-by-word like a Large Language Model (e.g., ChatGPT), this chatbot performs \textbf{Semantic Search}. 
+
+\subsection{Sentence Embeddings}
+When the server initializes, the \texttt{all-MiniLM-L6-v2} model reads the entire \texttt{faq\_data.json} dataset. It encodes each of the 30 standard questions into a 384-dimensional dense vector space. This pre-computation significantly reduces response latency.
+
+\subsection{Cosine Similarity}
+When a user submits a query, it is similarly encoded into a 384-dimensional vector. Using the \texttt{PyTorch} library, the backend computes the \textbf{Cosine Similarity} between the user's query vector and all pre-computed FAQ vectors. Cosine similarity measures the cosine of the angle between two multi-dimensional vectors, outputting a value between -1 and 1. A score closer to 1 indicates high semantic overlap. 
+
+The system selects the FAQ with the highest cosine score and extracts its corresponding answer. A confidence threshold (0.50) secures the bot against totally unrelated inputs.
+
+\section{Application Flow}
+The complete end-to-end flow of the application operates as follows:
+
+\begin{enumerate}
+    \item \textbf{User Interface Interaction:} The user accesses the web application and types a query into the chat interface. Upon submission, JavaScript prevents default form submission, renders the user's message on the screen, and triggers a loading typing-indicator.
+    \item \textbf{API Request:} The frontend script fires an asynchronous \texttt{POST} request to the FastAPI \texttt{/chat} endpoint containing the user's raw text.
+    \item \textbf{Vector Retrieval:} 
+    \begin{itemize}
+        \item The FastAPI backend receives the string and encodes it using the Sentence Transformer.
+        \item It calculates cosine similarity across the FAQ knowledge base.
+        \item The algorithm extracts the best match index, alongside the 2nd, 3rd, and 4th best matches. 
+    \end{itemize}
+    \item \textbf{Contextual Suggestions:} To predict what the user might ask next, the system takes the 2nd, 3rd, and 4th best similarity matches and maps them to a dictionary of \textit{Short Topics} (e.g., ``Track Order", ``Return Policy"). These act as follow-up predictive suggestions.
+    \item \textbf{DOM Updating:} The JSON payload—containing the matched answer, the confidence score, and the follow-up suggestions—is returned to the browser.
+    \item \textbf{Final Render:} The Javascript removes the typing indicator and drops the answer into the chat log alongside three clickable Glassmorphism UI buttons displaying the predictive follow-up topics.
+\end{enumerate}
+
+\section{Conclusion}
+By coupling state-of-the-art NLP sentence embeddings with an ultra-fast Python API and a beautifully designed native web frontend, \textbf{Team Syndicate} has successfully delivered a robust, highly extensible Retrieval-Based FAQ Chatbot. The resulting platform dramatically minimizes manual support requirements while maximizing the user experience through intelligent predictions and visually stunning design logic.
+
+\end{document}

@@ -1,0 +1,122 @@
+[
+    {
+        "question": "What are your shipping rates and delivery times?",
+        "answer": "We offer Standard Shipping (5-7 business days) for $5.99, Expedited Shipping (2-3 business days) for $12.99, and Next-Day Delivery for $19.99. Orders over $50 qualify for free Standard Shipping."
+    },
+    {
+        "question": "Do you ship internationally?",
+        "answer": "Yes, we ship to over 100 countries worldwide. International shipping rates and times vary depending on the destination and will be calculated at checkout."
+    },
+    {
+        "question": "How can I track my order?",
+        "answer": "Once your order ships, you will receive an email with a tracking link. You can also track your order by logging into your account and visiting the 'My Orders' section."
+    },
+    {
+        "question": "What is your return policy?",
+        "answer": "We accept returns within 30 days of delivery for most items. Items must be in their original condition and packaging. A return shipping fee of $5 may apply unless the item is defective."
+    },
+    {
+        "question": "How do I return an item?",
+        "answer": "To initiate a return, go to 'My Orders' in your account, select the item you wish to return, and follow the instructions to print your prepaid return label."
+    },
+    {
+        "question": "Can I exchange an item for a different size or color?",
+        "answer": "Yes, exchanges are free within 30 days of delivery. Log into your account to start an exchange request, and we will ship the new item once we receive the original one."
+    },
+    {
+        "question": "When will I receive my refund?",
+        "answer": "Refunds are processed within 3-5 business days after we receive your returned item. Please allow an additional 3-5 days for your bank to post the credit to your account."
+    },
+    {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept Visa, MasterCard, American Express, Discover, PayPal, Apple Pay, and Google Pay. We also offer financing options through Affirm and Klarna."
+    },
+    {
+        "question": "Is it safe to use my credit card on your site?",
+        "answer": "Absolutely. Our website uses industry-standard SSL encryption to protect your personal and payment information. We do not store your full credit card details on our servers."
+    },
+    {
+        "question": "Why was my payment declined?",
+        "answer": "Payments can be declined for several reasons, including incorrect billing information, insufficient funds, or a block from your bank. Please double-check your details and try again, or contact your bank for assistance."
+    },
+    {
+        "question": "How do I create an account?",
+        "answer": "Click the 'Sign In / Register' button at the top right of our homepage. Enter your email address, create a password, and follow the prompts to complete your registration."
+    },
+    {
+        "question": "I forgot my password. How can I reset it?",
+        "answer": "Click the 'Forgot Password?' link on the login page. We'll send a password reset link to your registered email address."
+    },
+    {
+        "question": "How can I update my account information?",
+        "answer": "Log into your account and navigate to 'Account Settings' to update your email, password, payment methods, and shipping addresses."
+    },
+    {
+        "question": "Can I check out as a guest?",
+        "answer": "Yes, you can check out as a guest without creating an account. However, creating an account allows for faster checkout on future purchases and easier order tracking."
+    },
+    {
+        "question": "How do I know if an item is in stock?",
+        "answer": "Inventory availability is displayed on the product page. If an item is out of stock, you can sign up for email notifications to be alerted when it is back in stock."
+    },
+    {
+        "question": "Do you offer warranties on your products?",
+        "answer": "Most of our electronics and appliances come with a standard 1-year manufacturer warranty. Extended warranties can be purchased during checkout."
+    },
+    {
+        "question": "Can I cancel or modify my order?",
+        "answer": "Orders can be modified or canceled within 30 minutes of placement. Go to 'My Orders' and select the cancel option. If standard processing has begun, you will need to return the item once received."
+    },
+    {
+        "question": "Where can I find product reviews?",
+        "answer": "Product reviews are located at the bottom of each product detail page. You can read reviews from other verified buyers or leave your own."
+    },
+    {
+        "question": "Do you offer Price Matching?",
+        "answer": "We strive to offer incredibly competitive prices, but we currently do not offer direct price matching. However, we frequently run sales and promotional events."
+    },
+    {
+        "question": "How can I apply a promo code?",
+        "answer": "You can enter your promotional code in the 'Discount Code' box during checkout before you finalize your payment."
+    },
+    {
+        "question": "Do you offer a student or military discount?",
+        "answer": "Yes! We offer a 10% discount for active military personnel and students. Please verify your status via our partner program link at the bottom of the page to receive your code."
+    },
+    {
+        "question": "What should I do if an item is missing from my order?",
+        "answer": "Sometimes items are shipped separately. Check your order status to see if there are multiple tracking numbers. If all shipments are complete and an item is still missing, please contact customer support and we will replace it right away."
+    },
+    {
+        "question": "My order arrived damaged. What do I do?",
+        "answer": "We're sorry to hear that! Please contact our customer support team within 48 hours of delivery with photos of the damaged item and packaging. We will prioritize sending a replacement."
+    },
+    {
+        "question": "How do I contact Customer Support?",
+        "answer": "Our customer support team is available 24/7. You can reach us via phone at 1-800-123-4567, email at support@ecommerce.example, or via live chat on our website."
+    },
+    {
+        "question": "Can I order over the phone?",
+        "answer": "Yes, our customer service representatives are happy to assist you with placing an order securely over the phone. Call us at 1-800-123-4567."
+    },
+    {
+        "question": "Do you have physical store locations?",
+        "answer": "Currently, we operate exclusively online to pass the savings onto you. This allows us to offer thousands of products without the overhead of physical retail space."
+    },
+    {
+        "question": "What is your privacy policy?",
+        "answer": "We take your privacy seriously. We only collect necessary information for processing your orders and improving your experience. We never sell your data. You can read our full policy by clicking 'Privacy Policy' at the footer of our website."
+    },
+    {
+        "question": "How can I unsubscribe from marketing emails?",
+        "answer": "You can click the 'Unsubscribe' link at the bottom of any of our promotional emails, or you can manage your email preferences in your Account Settings."
+    },
+    {
+        "question": "Do you sell gift cards?",
+        "answer": "Yes, we offer both physical gift cards and e-gift cards. They can be found via the 'Gift Cards' link in the main navigation menu and do not expire."
+    },
+    {
+        "question": "How do I use my store credit?",
+        "answer": "Store credit is automatically linked to your account. During checkout, you will have the option to apply available store credit to your purchase total before entering a credit card."
+    }
+]
